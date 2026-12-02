@@ -104,6 +104,7 @@ ShogoVR.exe is now only a settings window. It no longer starts the game.
 5. Enjoy Shogo in VR :)
 
 **Important Note : Do NOT run ShogoVRBridge.exe manually, or manually close it when you're finished with your play session. ShogoVR.exe manages ShogoVRBridge automatically so that you don't have to!**
+
 Duplicate windows of ShogoVRBridge will lead to unintended weird interactions and glitches.
 
 **To uninstall**, obliterate the shogoVR folder and it's gone.
