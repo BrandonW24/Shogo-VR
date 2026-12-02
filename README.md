@@ -85,7 +85,8 @@ Inside the folder, you should have ShogoVR.exe and ShogoVRBridge.exe
 
 
 ShogoVR.exe is now only a settings window. It no longer starts the game. 
-you'll start Shogo the normal way with your Shogo.exe with `-rez ShogoVR` in Shogo's launcher's Advanced options
+
+**you'll start Shogo the normal way with your Shogo.exe file, with `-rez ShogoVR` added to Shogo's launcher's Advanced command-line**
 
    
 2. Open Shogo's own launcher (Shogo.exe), click Advanced..., put
@@ -102,6 +103,8 @@ you'll start Shogo the normal way with your Shogo.exe with `-rez ShogoVR` in Sho
 
 5. Enjoy Shogo in VR :)
 
+**Important Note : Do NOT run ShogoVRBridge.exe manually, or manually close it when you're finished with your play session. ShogoVR.exe manages ShogoVRBridge automatically so that you don't have to!**
+Duplicate windows of ShogoVRBridge will lead to unintended weird interactions and glitches.
 
 **To uninstall**, obliterate the shogoVR folder and it's gone.
 
