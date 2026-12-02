@@ -168,13 +168,14 @@ It'll really help me solve any issues you may encounter!
   * ~~10/3/2026 Still occurring~~
 
 * ~~The launcher will often not launch ShogoVR properly (lol), see above on how to launch the mod without the ShogoVR launcher~~
+  
 * The game can and will crash at random.
   * 10/3/2026 Added a crash reporter to help diagnose random crashes
-  * Game often crashes after attempting to load a save file
-    * Game will often crash after pressing buttons during the loading process
+    
+* Game often crashes after attempting to load a save file too quickly
+   * Game will often crash after pressing buttons during the loading process
   
 * The game will sometimes crash in the menu
-  * I noticed that when you're navigating the menu *too* quickly Shogo implodes? Could be a cause, could also not be at the same time.
 
 * VR body simulation is a bit wonky
   * MCAs have a lot of geometry that clips into your face
@@ -185,15 +186,15 @@ It'll really help me solve any issues you may encounter!
 * ~~Clarity still needs some work~~
   * Fixed with release 1.1.2
 
-* Transforming from vehicle mode back to mech mode will bug your MCA's body animations (I recommend disabling the body in the options when this happens for now)
-  * It appears to fix itself after a couple minutes?
+* ~~Transforming from vehicle mode back to mech mode will bug your MCA's body animations (I recommend disabling the body in the options when this happens for now)~~
+  * ~~It appears to fix itself after a couple minutes?~~ Fixed in 1.2
 
 * Selecting the "display" option in your settings menu will crash the game outright, avoid it at all costs for now
 * Virtual Desktop displays the game entirely upside down
-* Launcher error `0xC0000005` is related to the launcher crashing
+* ~~Launcher error `0xC0000005` is related to the launcher crashing~~
 * Vignetting does not seem to work properly
-* Alt-tabbing is super likely to cause the game to crash
-* Weapon wheel does not work properly while in an MCA
+* ~~Alt-tabbing is super likely to cause the game to crash~~ Fixed in 1.2
+* ~~Weapon wheel does not work properly while in an MCA~~ Fixed in 1.2
 * ~~With Quest 3 & Quest 2 controllers there seems to be no way to bring up the in-game menu....~~
   * ~~**TODO: Make buttons rebindable & accessible from the launcher**~~
 
@@ -211,6 +212,12 @@ It'll really help me solve any issues you may encounter!
 **Not included:** Monolith's Shogo source code. The VR game code (`CShell.dll`) is built from Monolith's Shogo v2.2 source release. Its licence lets mods be shared free of charge but forbids redistributing the source, so `CShell.dll` ships only in compiled form, inside the zip. For the same reason, the edits that connect `game/` into Monolith's own files aren't and won't be published here.
 
 Building: `bridge/` and `launcher/` build with Visual Studio or MinGW-w64; see `launcher/BUILD.txt`. The installer is made by `ShogoVR-InstallerBuilder.exe` from a compiled `CShell.dll` plus an `AUTHORS.txt`.
+
+
+## Website listings
+Below are a couple webpages with useful information about ShogoVR, and great VR modding communities, check them out!
+* https://unflatvr.com/game/pcvr/shogo-vr-brandonw24/
+* https://pcvrcentral.com/mods/shogo-mobile-armor-division-shogo-vr
 
 ## Legal
 
